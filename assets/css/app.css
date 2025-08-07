@@ -24,7 +24,7 @@ body {
     font-weight: 500;
     display: flex;
     align-items: center;
-    background-color: var(--clr-grey-100);
+    background-color: var(--clr-purple-50);
     font-size: 0.81rem;
     color: var(--clr-purple-50);
     margin: 5em 2em;
@@ -71,6 +71,7 @@ img {
     gap: 1rem;
     padding: 2em;
     border-radius: 0.5em;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.1);
 }
 
 
@@ -97,6 +98,7 @@ img {
 .main__card--jonathan span {
     color: var(--clr-grey-200);
 }
+
 
 
 .main__card--jeanette,
