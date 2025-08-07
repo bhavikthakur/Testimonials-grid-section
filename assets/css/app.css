@@ -1,0 +1,111 @@
+:root {
+
+    /* ---------- PRIMARY COLORS-----  */
+    --clr-purple-500: hsl(263, 55%, 52%);
+    --clr-purple-300: hsl(264, 82%, 80%);
+    --clr-purple-50: hsl(260, 100%, 95%);
+
+    /* --- NEUTRAL COLORS---------  */
+    --clr-white-100: hsl(0, 0%, 100%);
+    --clr-grey-100: hsl(214, 17%, 92%);
+    --clr-grey-200: hsl(0, 0%, 81%);
+    --clr-grey-400: hsl(224, 10%, 45%);
+    --clr-grey-500: hsl(217, 19%, 35%);
+    --clr-blue-800: hsl(219, 29%, 14%);
+    --clr-black-800s: hsl(0, 0%, 7%);
+}
+
+
+body {
+    min-height: 100vh;
+    /* Font family  */
+    font-family: "Barlow Semi Condensed", sans-serif;
+    /* - Weights: 500, 600  */
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    background-color: var(--clr-grey-100);
+    font-size: 0.81rem;
+    color: var(--clr-purple-50);
+    margin: 5em 2em;
+}
+
+img {
+    border-radius: 50%;
+    width: 30px;
+    object-fit: cover;
+}
+
+/* ------ TYPOGRAPHY-------------  */
+
+.main__heading {
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+.main__body {
+    font-weight: 600;
+    font-size: 1.15rem;
+}
+
+.main__message {
+    line-height: 1.5;
+}
+
+
+
+/* --------- MAIN LAYOUT ---------------  */
+
+.main {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.main__card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2em;
+    border-radius: 0.5em;
+}
+
+
+.main__profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* ------- CLR FOR EACH PROFILE-------------  */
+
+.main__card--daniel {
+    background-color: var(--clr-purple-500);
+    background-image: url(../images/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: calc(100% - 80px) 0;
+
+}
+
+.main__card--jonathan {
+    background-color: var(--clr-grey-500);
+}
+
+.main__card--jonathan span {
+    color: var(--clr-grey-200);
+}
+
+
+.main__card--jeanette,
+.main__card--kira {
+    background-color: var(--clr-white-100);
+    color: var(--clr-grey-500);
+}
+
+.main__card--patrick {
+    background-color: var(--clr-blue-800);
+    color: var(--clr-grey-200);
+}
