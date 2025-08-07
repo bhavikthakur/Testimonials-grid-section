@@ -22,7 +22,7 @@ This challenge focuses on creating a **complex grid layout** with variable card 
 
 ## 📸 Live Demo
 
-🔗 [Live Site on Netlify/Vercel](https://bhavikthakur.github.io/Testimonials-grid-section/)
+🔗 [Live URL](https://bhavikthakur.github.io/Testimonials-grid-section/)
 
 ---
 
