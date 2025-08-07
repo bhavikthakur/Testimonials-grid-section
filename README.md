@@ -76,7 +76,7 @@ This challenge focuses on creating a **complex grid layout** with variable card 
 ## 🔧 Setup & Usage  
 1. Clone this repository:  
    ```bash
-   git clone https://github.com/YOUR_GITHUB_USERNAME/social-links-profile.git    
+   git clone https://github.com/bhavikthakur/Testimonials-grid-section.git   
 2. Open index.html in your browser. 
 
 ## ✅ Accessibility & Performance
